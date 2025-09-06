@@ -1,0 +1,1 @@
+# Avandu Jobs module init

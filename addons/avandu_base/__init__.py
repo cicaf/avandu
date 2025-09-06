@@ -1,0 +1,1 @@
+# Avandu Base module init
